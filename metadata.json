@@ -1,0 +1,5 @@
+{
+  "name": "TrendPulse AI",
+  "description": "Real-time social trend analysis and report generation using Google Search grounding.",
+  "requestFramePermissions": []
+}
